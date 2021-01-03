@@ -1,1 +1,1 @@
-Welcome to the mssql-django wiki homepage!
+Welcome to the mssql-django wiki!
