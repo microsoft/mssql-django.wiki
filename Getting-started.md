@@ -10,7 +10,7 @@
    your Django application or project to ``'mssql'``
    module path ::
 
-    'ENGINE': 'mssql'
+    `'ENGINE': 'mssql'`
 
 ### Installation for Linux
 
