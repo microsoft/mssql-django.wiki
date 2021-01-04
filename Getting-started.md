@@ -20,7 +20,7 @@
 
 3. Install django-mssql-backend ::
 
-    pip install django-mssql-backend
+    `pip install django-mssql-backend`
 
 4. Set the ``ENGINE`` setting in the settings.py file used by
    your Django application or project to ``'mssql'``
