@@ -10,3 +10,13 @@ Yes, this project is tested and works against Azure SQL DB.
 
 ### 4. Where do I submit feature requests or bug reports?
 Issues should be opened under this GitHub repository.
+
+### 5. Are there any limitations or known issues?
+The following features are currently not supported:
+* mssql-django does not support SQL-based regex commands
+* Altering a model field from or to Autofield at migration
+
+### 6. What are the future plans for this project?
+The following features and additions are planned:
+* install instructions for a CLR .dll file to add SQL-based regex command support to SQL Server or Azure SQL DB
+* refactor project test suite to account for expected test case failures
