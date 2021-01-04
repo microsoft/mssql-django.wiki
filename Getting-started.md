@@ -35,7 +35,7 @@ Here is an example of the database settings:
 ```
 DATABASES = {
     'default': {
-        'ENGINE': 'sql_server.pyodbc',
+        'ENGINE': 'mssql',
         'NAME': 'mydb',
         'USER': 'user@myserver',
         'PASSWORD': 'password',
@@ -43,7 +43,7 @@ DATABASES = {
         'PORT': '',
 
         'OPTIONS': {
-            'driver': 'ODBC Driver 13 for SQL Server',
+            'driver': 'ODBC Driver 17 for SQL Server',
         },
     },
 }
