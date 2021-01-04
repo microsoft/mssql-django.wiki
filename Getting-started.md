@@ -32,7 +32,8 @@
 
 Here is an example of the database settings:
 
-`DATABASES = {
+```
+DATABASES = {
     'default': {
         'ENGINE': 'sql_server.pyodbc',
         'NAME': 'mydb',
@@ -48,4 +49,5 @@ Here is an example of the database settings:
 }
 
 # set this to False if you want to turn off pyodbc's connection pooling
-DATABASE_CONNECTION_POOLING = False`
+DATABASE_CONNECTION_POOLING = False
+```
