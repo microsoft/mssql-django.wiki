@@ -20,3 +20,19 @@ The following features are currently not supported:
 The following features and additions are planned:
 * install instructions for a CLR .dll file to add SQL-based regex command support to SQL Server or Azure SQL DB
 * refactor project test suite to account for expected test case failures
+
+### 7. How do I fix the Error: "Connection refused..." from SQL Server?
+Check if TCP/IP is enabled.
+
+Open `SQL Server Configuration Manager`. Under `SQL Server Network Configuration`. Enable TCP/IP and active the IP used for connection in TCP/IP Properties.
+
+### 8. 'ODBC Driver 17 for SQL Server' : file not found
+If multiple versions of ODBC driver installed on the machine, specify the path to the driver in settings.py
+DATABASES = {
+    "default": {
+     ...
+        "OPTIONS": {
+            "driver": "/location/to/libmsodbcsql-17.0.so.2.1",
+        },
+    }
+}
