@@ -1,4 +1,4 @@
-## JSONField
+
 JSON Example:
 ```python
 # NullableJSONModel
