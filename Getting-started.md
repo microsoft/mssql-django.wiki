@@ -1,30 +1,30 @@
 ### Installation for Windows
 
-1. Install pyodbc 3.0 (or newer) and Django 2.2 (or newer)
+1. Install Django 2.2 (or newer)
 
-2. Install django-mssql-backend ::
+2. Install mssql-django :
 
-    pip install django-mssql-backend
+    `pip install mssql-django`
 
-3. Set the ``ENGINE`` setting in the settings.py file used by
-   your Django application or project to ``'mssql'``
-   module path ::
+3. Set the `ENGINE` setting in the settings.py file used by
+   your Django application or project to `mssql`
+   module path :
 
     `'ENGINE': 'mssql'`
 
 ### Installation for Linux
 
-1. Install pyodbc 3.0 (or newer) and Django 2.2 (or newer)
+1. Install Django 2.2 (or newer)
 
 2. Install Microsoft ODBC Driver 17 for SQL Server (or equivalent)
 
-3. Install django-mssql-backend ::
+2. Install mssql-django :
 
-    `pip install django-mssql-backend`
+    `pip install mssql-django`
 
 4. Set the ``ENGINE`` setting in the settings.py file used by
    your Django application or project to ``'mssql'``
-   module path ::
+   module path :
 
     `'ENGINE': 'mssql'`
 
