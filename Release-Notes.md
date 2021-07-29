@@ -1,4 +1,4 @@
-This page includes Release notes for the mssql-django backend. Each release note will tell you what's new in each version, and will also describe any backwards-incompatible changes made in that version.
+This page includes release notes for the mssql-django backend. Each release note will tell you what's new in each version, and will also describe any backwards-incompatible changes made in that version.
 
 ***
 
