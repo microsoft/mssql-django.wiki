@@ -1,10 +1,19 @@
+### Install Python
+* Make sure Python and pip are installed.
+
 ### Installation for Windows
 
-1. Install Django 2.2 (or newer)
+1. Install Django:  
 
-2. Install mssql-django :
+```
+pip install django
+```
 
-    `pip install mssql-django`
+2. Install mssql-django:
+
+```
+pip install mssql-django
+```
 
 3. Set the `ENGINE` setting in the settings.py file used by
    your Django application or project to `mssql`
@@ -14,13 +23,17 @@
 
 ### Installation for Linux
 
-1. Install Django 2.2 (or newer)
-
+1. Install Django
+```
+pip install django
+```
 2. Install Microsoft ODBC Driver 17 for SQL Server (or equivalent)
 
 2. Install mssql-django :
+```
+pip install mssql-django
+```
 
-    `pip install mssql-django`
 
 4. Set the ``ENGINE`` setting in the settings.py file used by
    your Django application or project to ``'mssql'``
