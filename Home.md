@@ -4,4 +4,6 @@ Welcome to the mssql-django wiki!
 
 [Getting started](https://github.com/microsoft/mssql-django/wiki/Getting-started)
 
+[Release Notes](https://github.com/microsoft/mssql-django/wiki/Release-Notes)
+
 [Troubleshooting](https://github.com/microsoft/mssql-django/wiki/Troubleshooting)
