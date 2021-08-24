@@ -6,4 +6,6 @@ Welcome to the mssql-django wiki!
 
 [Release Notes](https://github.com/microsoft/mssql-django/wiki/Release-Notes)
 
+[Upcoming Release Notes](https://github.com/microsoft/mssql-django/wiki/Upcoming-Release-Notes)
+
 [Troubleshooting](https://github.com/microsoft/mssql-django/wiki/Troubleshooting)
