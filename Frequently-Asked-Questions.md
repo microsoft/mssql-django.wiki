@@ -20,3 +20,8 @@ The following features are currently not supported:
 The following features and additions are planned:
 * install instructions for a CLR .dll file to add SQL-based regex command support to SQL Server or Azure SQL DB
 * refactor project test suite to account for expected test case failures
+
+### 7. Is there a release schedule or roadmap?
+Yes, we will generally follow Django major releases by providing a General Availability release of mssql-django one month prior to the Django major release. We also intend to provide 1-2 preview releases of mssql-django in advance of our GA release.
+
+The anticipated GA release for this project will be November 2021, to coincide with the expected Django 4.0 release.
