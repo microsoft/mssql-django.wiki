@@ -44,4 +44,21 @@ How to setup:
 	        },
 	    },
 }
+```  
+## ActiveDirectoryMsi  
+To use managed identity, add `Authentication=ActiveDirectoryMsi` to `extra_params`. 
+```python
+DATABASES = {
+    "default": {
+        "ENGINE": "mssql",
+        "NAME": "your_db",
+        "HOST": "database.windows.net",
+        "PORT": "1433",
+        "OPTIONS": {
+            "driver": "ODBC Driver 17 for SQL Server",
+            "extra_params": "Authentication=ActiveDirectoryMsi",
+        },
+    },
+}
+
 ```
