@@ -4,11 +4,16 @@ This page includes anticipated release notes for work-in-progress. Each release 
 
 # mssql-django 1.1 Release Notes (November 2021)
 
-## Added:
+### Added:
+* Support for Django 4.0
+* ActiveDirectoryMsi authentication
+* inspectdb with `--schema` flag
 ------------
-
-## Updated:
-------------
-
-## Fixed Issues:
-* Github Issue #60 - Azure SQL version/features is now checked correctly
+### Fixed Issues:
+* Azure SQL version/features is now checked correctly
+* Collation conflict when creating temp table
+* Fixed unicode constraint name error
+* bulk_update set fields to null
+* Index name error for user-defined schema
+* bulk batch size exceeding parameters limit
+* Migration Alter(rename) field
