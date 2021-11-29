@@ -5,7 +5,7 @@ This page includes anticipated release notes for work-in-progress. Each release 
 # mssql-django 1.1 Release Notes (November 2021)
 
 ### Added:
-* Support for Django 4.0
+* Core support for Django 4.0
 * ActiveDirectoryMsi authentication
 * inspectdb with `--schema` flag
 ------------
