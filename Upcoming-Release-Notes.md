@@ -8,7 +8,7 @@ This page includes anticipated release notes for work-in-progress. Each release 
 * Core support for Django 4.0
 * ActiveDirectoryMsi authentication
 * inspectdb with `--schema` flag
-------------
+
 ### Fixed Issues:
 * Azure SQL version/features is now checked correctly
 * Collation conflict when creating temp table
