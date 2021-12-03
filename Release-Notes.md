@@ -1,8 +1,9 @@
 This page includes release notes for the mssql-django project. Each release note will tell you what's been added, updated or fixed.  It will also describe any backwards-incompatible changes made in that version.
 
 ***
-# mssql-django 1.1 Preview Release Notes
+# mssql-django 1.1 Release Notes
 ## Added:
+* Added core support for Django 4.0
 * Added ActiveDirectoryMsi authentication
 
 ## Fixed Issues:
