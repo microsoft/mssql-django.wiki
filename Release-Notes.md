@@ -7,7 +7,7 @@ This page includes release notes for the mssql-django project. Each release note
 * Added ActiveDirectoryMsi authentication
 
 ## Fixed Issues:
-* Fixed bulk_update fields to null
+* Fixed bulk_update issue when exceeding limit for number of parameters
 
 # mssql-django 1.0 Release Notes
 
