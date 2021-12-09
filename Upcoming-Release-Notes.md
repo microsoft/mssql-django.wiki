@@ -6,6 +6,7 @@ This page includes anticipated release notes for work-in-progress. Each release 
 * Migration alterfield and indexes issue
 ### Added:
 * setencoding and setdecoding in settings.py
+***
 ## mssql-django 1.1 Release Notes (November 2021)
 
 ### Added:
