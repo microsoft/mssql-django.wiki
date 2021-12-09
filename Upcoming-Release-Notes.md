@@ -1,8 +1,12 @@
 This page includes anticipated release notes for work-in-progress. Each release note will tell you what's intended to be added, updated or fixed.  It will also describe any backwards-incompatible changes made in that version. Please be advised that these notes are subject to change. 
 
 ***
-
-# mssql-django 1.1 Release Notes (November 2021)
+## mssql-django 1.1.1 Release Notes (December 2021)
+### Fixed:
+* Migration alterfield and indexes issue
+### Added:
+* setencoding and setdecoding in settings.py
+## mssql-django 1.1 Release Notes (November 2021)
 
 ### Added:
 * Core support for Django 4.0
