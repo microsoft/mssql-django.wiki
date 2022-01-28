@@ -1,6 +1,14 @@
 This page includes anticipated release notes for work-in-progress. Each release note will tell you what's intended to be added, updated or fixed.  It will also describe any backwards-incompatible changes made in that version. Please be advised that these notes are subject to change. 
 
 ***
+## mssql-django 1.1.2 Release Notes (January 2022)
+### Fixed:
+* Duplicated index created when alter foreignkey
+* Migration error when alter fields to JSONField/TextField
+* Migration not detected for non-default schema
+* Unique index lost when renaming M2M field
+***
+
 ## mssql-django 1.1.1 Release Notes (December 2021)
 ### Fixed:
 * Migration alterfield and indexes issue
