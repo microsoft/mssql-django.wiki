@@ -27,7 +27,7 @@ If the Always Encrypted wizard doesn't work you can manually add the Key Vault b
 and selecting **New Column Master Key ...**, changing **Key store** to Azure Key Vault and selecting the key to use. If you do it this way choose the key you added in the **Select column master key** dropdown instead of choosing Auto generate column master key in the **Master Key Configuration** section.
 
 
-After encrypting the columns change `settings.py` to enable decryption. Put `"extra_params": "ColumnEncryption=Enabled;KeyStoreAuthentication=KeyVaultClientSecret;KeyStorePrincipalId=XXXXX;KeyStoreSecret=YYYYY"` where XXXXX nad YYYYY are the **Application (client) ID** and **Client secret value** in the `OPTIONS` dictionary in the `DATABASES` dictionary in `settings.py` e.g:
+After encrypting the columns change `settings.py` to enable decryption. Put `"extra_params": "ColumnEncryption=Enabled;KeyStoreAuthentication=KeyVaultClientSecret;KeyStorePrincipalId=XXXXX;KeyStoreSecret=YYYYY"` where XXXXX and YYYYY are the **Application (client) ID** and **Client secret value** in the `OPTIONS` dictionary in the `DATABASES` dictionary in `settings.py` e.g:
 ```python
 DATABASES = {
     "default": {
