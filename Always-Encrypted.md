@@ -41,3 +41,4 @@ DATABASES = {
     },
 }
 ```
+Only client ID/secret is supported. Username/password, Managed Identity and AKV Interactive are unsupported at this time.
