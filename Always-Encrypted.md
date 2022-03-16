@@ -20,7 +20,7 @@ DATABASES = {
 ## Azure key vault (Windows + Linux using ODBC 17.9)
 [Documentation on how to configure Always Encrypted using Azure Key Vault](https://docs.microsoft.com/en-us/azure/azure-sql/database/always-encrypted-azure-key-vault-configure?tabs=azure-powershell). You can follow up to "Create a client application that works with the encrypted data" skipping the "Create a table" step and instead let Django handle creating the tables by running `python manage.py migrate`.
 
-If the Always Encrypted wizard doesn't work you can manually add the Key Vault by right clicking **Columns Master Keys** folder found under the **Security > Always Encrypted Keys** in SSMS.
+If the Always Encrypted wizard doesn't work you can manually add the Key Vault by right clicking **Columns Master Keys** folder found under the **Security > Always Encrypted Keys** in SSMS
 
 <img width="237" alt="AEAddKeyVault" src="https://user-images.githubusercontent.com/59151084/157137060-4a7e2181-5826-4e4c-8a4c-d6ba1f23c4a4.png">
 
