@@ -60,5 +60,7 @@ DATABASES = {
         },
     },
 }
-
 ```
+If you want to run unit test then the test database must be manually created and you need to pass in the `--keepdb` argument.
+
+If you are getting a `VIEW ANY COLUMN MASTER KEY DEFINITION permission denied in database` error run `EXEC sp_addrolemember N'db_owner', N'<Name>'`, replacing `<Name>` with the name of the VM in system-assigned managed identity or the name of the managed identity in user-assigned managed identity.
