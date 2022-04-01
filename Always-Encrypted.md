@@ -27,7 +27,7 @@ If the Always Encrypted wizard doesn't work you can manually add the Key Vault b
 and selecting **New Column Master Key ...**, changing **Key store** to Azure Key Vault and selecting the key to use. If you do it this way choose the key you added in the **Select column master key** dropdown instead of choosing Auto generate column master key in the **Master Key Configuration** section.
 
 
-After encrypting the columns change `settings.py` to enable decryption. Put `"extra_params": "ColumnEncryption=Enabled;KeyStoreAuthentication=KeyVaultClientSecret;KeyStorePrincipalId=XXXXX;KeyStoreSecret=YYYYY"` where XXXXX and YYYYY are the **Application (client) ID** and **Client secret value** in the `OPTIONS` dictionary in the `DATABASES` dictionary in `settings.py` e.g:
+After encrypting the columns change `settings.py` to enable decryption. Put `"extra_params": "ColumnEncryption=Enabled;KeyStoreAuthentication=KeyVaultClientSecret;KeyStorePrincipalId=XXXXX;KeyStoreSecret=YYYYY"` where XXXXX and YYYYY are the **Application (client) ID** and **Client secret value** in the `OPTIONS` dictionary in the `DATABASES` dictionary in `settings.py` e.g.:
 ```python
 DATABASES = {
     "default": {
@@ -44,8 +44,7 @@ DATABASES = {
 
 ## Managed Identity
 Follow the [Microsoft documentation on how to configure Always Encrypted using Azure Key Vault](https://docs.microsoft.com/en-us/azure/azure-sql/database/always-encrypted-azure-key-vault-configure?tabs=azure-powershell) to create a key vault and set up the encrypted columns. You can follow up to "Create a client application that works with the encrypted data" skipping the "Create a table" step and instead let Django handle creating the tables by running `python manage.py migrate`.
-
-On the VM download [Visual C++ 2017](https://docs.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist?view=msvc-170) and download the [ODBC Driver](https://docs.microsoft.com/en-us/sql/connect/odbc/download-odbc-driver-for-sql-server?view=sql-server-ver15)
+On the VM download the [ODBC Driver](https://docs.microsoft.com/en-us/sql/connect/odbc/download-odbc-driver-for-sql-server?view=sql-server-ver15).
 
 ### System-Assigned
 Follow the Microsoft docs on setting up [system-assigned managed identity to access Azure SQL](https://docs.microsoft.com/en-us/azure/active-directory/managed-identities-azure-resources/tutorial-windows-vm-access-sql) up to the "Access data" section.
