@@ -1,5 +1,23 @@
 This page includes anticipated release notes for work-in-progress. Each release note will tell you what's intended to be added, updated or fixed.  It will also describe any backwards-incompatible changes made in that version. Please be advised that these notes are subject to change. 
 
+
+## mssql-django 1.1.3 Release Notes (April 2022)
+### Added:
+* Add possibility for token authentication (#102) 
+* Returning ids/rows after bulk insert (#107) 
+* Unit test for issues #110 and #90 (#115)
+
+
+### Fixed:
+* Only drop necessary indexes during field rename (#97) 
+* KeyTransformExact applied to all databases (#98)
+* Alter nullability for foreign key (#93)
+* Overridden functions not working with other DBs (#105) 
+* reset_sequences argument in sql_flush (#112)
+* Add offset clause for all Django versions (#117) 
+* Fixed issues related to unique constraints (#106)
+
+
 ***
 ## mssql-django 1.1.2 Release Notes (January 2022)
 ### Fixed:
