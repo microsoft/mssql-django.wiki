@@ -2,8 +2,9 @@ This page includes anticipated release notes for work-in-progress. Each release 
 
 ## December release
 ### Added:
-* Timezone support (To use will need to do some manual migrations. See [the wiki page on timezone support](https://github.com/microsoft/mssql-django/wiki/Timezone-Support))
-
+* Timezone support (To use will need to do some manual migrations. See [the wiki page on timezone support](https://github.com/microsoft/mssql-django/wiki/Timezone-Support)) (#140, #160)
+* Fixed inserting into tables with triggers fails (#158, #161)
+* Returning rows after bulk insert is off by default and can be enabled by setting `return_rows_bulk_insert` in the `OPTIONS` dictionary to `True` (#161)
 
 ## mssql-django 1.1.3 Release Notes (April 2022)
 ### Added:
