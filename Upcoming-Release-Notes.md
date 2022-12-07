@@ -5,6 +5,22 @@ This page includes anticipated release notes for work-in-progress. Each release 
 * Timezone support (To use will need to do some manual migrations. See [the wiki page on timezone support](https://github.com/microsoft/mssql-django/wiki/Timezone-Support)) (#140, #160)
 * Fixed inserting into tables with triggers fails (#158, #161)
 * Returning rows after bulk insert is off by default and can be enabled by setting `return_rows_bulk_insert` in the `OPTIONS` dictionary to `True` (#161)
+* Add capability to convert to and from AutoField and BigAutoField #128
+* Add TimeZone support #140
+* add support for django 4.1 #208
+* Added hashing function support #152
+* Add xor bit shift support #172
+* Add support for left and right arithmetic bit shift #182
+* add jsonfield support for sql managed instance #198
+
+### Fixed:
+* Fix #137: handle legacy unique together constraint #138
+* Fix random order by issue #142
+* Add workaround for insert into table with trigger error #158 and #161
+* Fix altering unique, nullable field to non-nullable error #163
+* Fix date_trunc_sql() to work with < 4-digit year #188
+
+
 
 ## mssql-django 1.1.3 Release Notes (April 2022)
 ### Added:
