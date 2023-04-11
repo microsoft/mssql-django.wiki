@@ -1,6 +1,6 @@
 This page includes anticipated release notes for work-in-progress. Each release note will tell you what's intended to be added, updated or fixed.  It will also describe any backwards-incompatible changes made in that version. Please be advised that these notes are subject to change. 
 
-## December release
+## Django 1.2 Release Notes (December 2022)
 ### Added:
 * Timezone support (To use will need to do some manual migrations. See [the wiki page on timezone support](https://github.com/microsoft/mssql-django/wiki/Timezone-Support)) (#140, #160)
 * Fixed inserting into tables with triggers fails (#158, #161)
