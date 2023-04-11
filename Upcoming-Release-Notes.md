@@ -1,6 +1,6 @@
 This page includes anticipated release notes for work-in-progress. Each release note will tell you what's intended to be added, updated or fixed.  It will also describe any backwards-incompatible changes made in that version. Please be advised that these notes are subject to change. 
 
-## May Release Notes
+## May 2023 Release Notes
 ### TBA
 
 ## Django 1.2 Release Notes (December 2022)
