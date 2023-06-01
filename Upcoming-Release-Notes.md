@@ -22,7 +22,7 @@ This page includes anticipated release notes for work-in-progress. Each release 
 * Add support for left and right arithmetic bit shift (#182)
 * Add jsonfield support for sql managed instance (#198)
 * Add support for sql server 2022 (#202)
-* Add support for django 4.1 (#208)
+* Add support for Django 4.1 (#208)
 
 ### Fixed:
 * Fix #137: handle legacy unique together constraint (#138)
