@@ -1,6 +1,6 @@
 This page includes anticipated release notes for work-in-progress. Each release note will tell you what's intended to be added, updated or fixed.  It will also describe any backwards-incompatible changes made in that version. Please be advised that these notes are subject to change. 
 
-## Django 1.3 Release Notes (May 2023)
+## mssql-django 1.3 Release Notes (May 2023)
 ### Added:
 * Add case-sensitive feature for Replace function (#222)
 * Add support for Django 4.2 (#269)
@@ -11,7 +11,7 @@ This page includes anticipated release notes for work-in-progress. Each release 
 * Fix left padding function to return strings with correct length (#226)
 * Fix limit_offset_sql to handle cases when there is no OFFSET (#235)
 
-## Django 1.2 Release Notes (December 2022)
+## mssql-django 1.2 Release Notes (December 2022)
 ### Added:
 * Timezone support (To use will need to do some manual migrations. See [the wiki page on timezone support](https://github.com/microsoft/mssql-django/wiki/Timezone-Support)) (#140, #160)
 * Fixed inserting into tables with triggers fails (#158, #161)
