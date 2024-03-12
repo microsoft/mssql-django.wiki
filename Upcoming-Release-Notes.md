@@ -1,5 +1,29 @@
 This page includes anticipated release notes for work-in-progress. Each release note will tell you what's intended to be added, updated or fixed.  It will also describe any backwards-incompatible changes made in that version. Please be advised that these notes are subject to change. 
 
+## mssql-django 1.4.1 Release Notes (March 2024)
+### Added:
+* add support for boolean aggregates (#332)
+* Support GeneratedField (#335)
+
+### Fixed:
+* revert can_return_rows_from_bulk_insert to False (#336)
+* Modify bulk update default value (#341)
+* Remove subqueries from group by. Fixes #343 (#344)
+* Set boolean expr flag to false, unskip constraint tests (#349)
+* Fix aggregate queries with case expressions (#354)
+* Update SQL query for split parameters function (#358)
+
+## mssql-django 1.4 Release Notes (January 2024)
+### Added:
+* Add db_comment support (#318)
+* Django 5.0 support (#327)
+
+### Fixed:
+* Fix introspection test on SmallAutoField (#287)
+* Fix converting date/time from character string. (#290)
+* Add logic to include deleting _meta.indexes to _delete_indexes (#292)
+* Implement fix for empty aggregate (#324)
+
 ## mssql-django 1.3 Release Notes (May 2023)
 ### Added:
 * Add case-sensitive feature for Replace function (#222)
