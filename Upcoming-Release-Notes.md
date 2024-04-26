@@ -1,5 +1,20 @@
 This page includes anticipated release notes for work-in-progress. Each release note will tell you what's intended to be added, updated or fixed.  It will also describe any backwards-incompatible changes made in that version. Please be advised that these notes are subject to change. 
 
+## mssql-django 1.5 Release Notes (April 2024)
+### Added:
+* Add flag to db_comments condition (#373)
+  * Users can now set the `supports_comments` feature to false to disable comment retrieval
+
+### Fixed:
+* Fix add autofield (#357)
+* Fix param format bug (#378)
+* Fix query, ensure that we only check tables in the right schema (#381)
+
+## mssql-django 1.4.2 Release Notes (March 2024)
+### Fixed:
+* restore original uuid behaviour (#364)
+Will be adding native UUID support in future release
+
 ## mssql-django 1.4.1 Release Notes (March 2024)
 ### Added:
 * add support for boolean aggregates (#332)
