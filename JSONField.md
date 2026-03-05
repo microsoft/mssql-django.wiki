@@ -13,7 +13,7 @@ JSON Example:
             {'x': 'y'},
         ]
 ```
-* Quoted strings are NOT supported, like {'e': '"quoted"'}. The value will be saved, but lookups may not work as expected.
+* Quoted strings like {'e': '"quoted"'} are supported. The value will be saved and lookups will work as expected.
 
 * `isnull` lookup, if set to `True`, it will return a QuerySet for keys that are not exist and keys that have value `None(null)`.
 

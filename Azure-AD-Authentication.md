@@ -17,7 +17,7 @@ How to setup:
 	        "HOST": "example.database.windows.net",
 	        "PORT": "1433",
 	        "OPTIONS": {
-	            "driver": "ODBC Driver 17 for SQL Server",
+	            "driver": "ODBC Driver 18 for SQL Server",
 	            "extra_params": "Authentication=ActiveDirectoryServicePrincipal",
 	        },
 	    },
@@ -27,7 +27,7 @@ How to setup:
 ## Active Directory Interactive
 
 How to setup:  
-(Interactive authentication only work on Windows, recommend using the [latest](https://docs.microsoft.com/en-us/sql/connect/odbc/download-odbc-driver-for-sql-server?view=sql-server-ver15) version of ODBC 17 driver, some older versions may not be supported)  
+(Interactive authentication only works on Windows, recommend using the [latest](https://docs.microsoft.com/en-us/sql/connect/odbc/download-odbc-driver-for-sql-server?view=sql-server-ver15) version of the ODBC driver)  
 1. In project settings.py, add `Authentication=ActiveDirectoryInteractive` to `extra_params`
 2. After running the Django project, a window will pop up asking the user to enter a password
 ```python
@@ -39,7 +39,7 @@ How to setup:
 	        "HOST": "example.database.windows.net",
 	        "PORT": "1433",
 	        "OPTIONS": {
-	            "driver": "ODBC Driver 17 for SQL Server",
+	            "driver": "ODBC Driver 18 for SQL Server",
 	            "extra_params": "Authentication=ActiveDirectoryInteractive",
 	        },
 	    },
@@ -55,7 +55,7 @@ DATABASES = {
         "HOST": "database.windows.net",
         "PORT": "1433",
         "OPTIONS": {
-            "driver": "ODBC Driver 17 for SQL Server",
+            "driver": "ODBC Driver 18 for SQL Server",
             "extra_params": "Authentication=ActiveDirectoryMsi",
         },
     },

@@ -27,7 +27,7 @@ pip install mssql-django
 ```
 pip install django
 ```
-2. Install Microsoft ODBC Driver 17 for SQL Server (or equivalent)
+2. Install Microsoft ODBC Driver 18 for SQL Server (recommended) or ODBC Driver 17
 
 2. Install mssql-django :
 ```
@@ -56,7 +56,7 @@ DATABASES = {
         'PORT': '',
 
         'OPTIONS': {
-            'driver': 'ODBC Driver 17 for SQL Server',
+            'driver': 'ODBC Driver 18 for SQL Server',
         },
     },
 }
