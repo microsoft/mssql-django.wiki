@@ -3,19 +3,13 @@
 
 ### Installation for Windows
 
-1. Install Django:  
-
-```
-pip install django
-```
-
-2. Install mssql-django:
+1. Install mssql-django (pulls in Django, pyodbc, and pytz automatically):
 
 ```
 pip install mssql-django
 ```
 
-3. Set the `ENGINE` setting in the settings.py file used by
+2. Set the `ENGINE` setting in the settings.py file used by
    your Django application or project to `mssql`
    module path :
 
@@ -23,19 +17,15 @@ pip install mssql-django
 
 ### Installation for Linux
 
-1. Install Django
-```
-pip install django
-```
-2. Install Microsoft ODBC Driver 18 for SQL Server (recommended) or ODBC Driver 17
+1. Install Microsoft ODBC Driver 18 for SQL Server (recommended) or ODBC Driver 17
 
-2. Install mssql-django :
+2. Install mssql-django (pulls in Django, pyodbc, and pytz automatically):
 ```
 pip install mssql-django
 ```
 
 
-4. Set the ``ENGINE`` setting in the settings.py file used by
+3. Set the ``ENGINE`` setting in the settings.py file used by
    your Django application or project to ``'mssql'``
    module path :
 
