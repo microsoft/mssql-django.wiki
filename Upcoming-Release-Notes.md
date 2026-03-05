@@ -1,5 +1,43 @@
 This page includes anticipated release notes for work-in-progress. Each release note will tell you what's intended to be added, updated or fixed.  It will also describe any backwards-incompatible changes made in that version. Please be advised that these notes are subject to change. 
 
+## mssql-django 1.7 Release Notes (March 2026)
+### Added:
+* Django 6.0 and Python 3.14 support (#488, #506, #507, #508, #509, #510)
+* SQL Server 2025 support with Linux CI (#489)
+* Composite primary key support for Django 5.2+ (#462, #465, #501, #504)
+* ODBC Driver 18 as default with automatic v17 fallback (#493)
+* Devcontainer for local development (#500)
+* Copilot instructions and AI-assisted development prompts (#495)
+
+### Improved:
+* Enhanced `quote_name()` identifier handling for aliases with periods (#490)
+* Meta.indexes restoration on field alteration (#498)
+* Pipeline and CI infrastructure — public ADO pipelines, SQL Server 2025 CI (#473, #474)
+
+### Fixed:
+* JSON lookup path handling — prevent double-escaping of special characters (#506)
+* Batching and ORDER BY compatibility with offset queries (#507)
+* `db_default` bulk insert alignment (#508)
+* JSON ordering deduplication and exclusion hygiene (#509)
+* StringAgg `order_by` support including OuterRef handling (#510, #511, #512)
+* Package distribution — exclude testapp from pip installs (#503)
+
+### Breaking Changes:
+* Default ODBC driver changed from v17 to v18 (automatic fallback to v17 if not installed)
+
+## mssql-django 1.6 Release Notes (August 2025)
+### Added:
+* Django 5.1 support (#452, #454, #456, #457)
+* Django 5.2 support — improved identifier quoting, auto-schema creation, JSONArray function (#468, #460, #461)
+
+### Improved:
+* Enhanced JSON functionality — backward-compatible lookup logic, refactored `has_key` (#448, #459)
+* Pipeline infrastructure — retry mechanism, improved ODBC installation, excluded uncovered tests (#455, #446, #449, #451)
+
+### Fixed:
+* Comprehensive test exclusions for Django 5.2 SQL Server limitations (#469)
+* Circular import resolution in multiple database tests for Django 5.1 (#453)
+
 ## mssql-django 1.5 Release Notes (April 2024)
 ### Added:
 * Add flag to db_comments condition (#373)
