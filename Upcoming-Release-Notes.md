@@ -22,9 +22,6 @@ This page includes anticipated release notes for work-in-progress. Each release 
 * StringAgg `order_by` support including OuterRef handling (#510, #511, #512)
 * Package distribution — exclude testapp from pip installs (#503)
 
-### Breaking Changes:
-* Default ODBC driver changed from v17 to v18 (automatic fallback to v17 if not installed)
-
 ## mssql-django 1.6 Release Notes (August 2025)
 ### Added:
 * Django 5.1 support (#452, #454, #456, #457)
