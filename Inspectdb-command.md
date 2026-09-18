@@ -1,12 +1,22 @@
-Inspectdb command now supports multiple schemas, use `--schema` to specify your schema to inpsect. 
-```
+# Inspecting a database schema
+
+Use `--schema` to select the schema inspected by `inspectdb`. The default is `dbo`.
+
+```console
 python manage.py inspectdb --schema "your_schema"
 ```
-Remember to add `mssql` to `INSTALLED_APPS`
+
+mssql-django 2.0 correctly handles schema names containing single quotes, for example:
+
+```console
+python manage.py inspectdb --schema "O'Brien"
 ```
+
+Add `mssql` to `INSTALLED_APPS`:
+
+```python
 INSTALLED_APPS = (
     ...
-    'mssql',
+    "mssql",
 )
-
 ```

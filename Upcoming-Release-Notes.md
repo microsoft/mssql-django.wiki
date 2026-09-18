@@ -1,4 +1,66 @@
-This page includes anticipated release notes for work-in-progress. Each release note will tell you what's intended to be added, updated or fixed.  It will also describe any backwards-incompatible changes made in that version. Please be advised that these notes are subject to change. 
+# Release notes
+
+The canonical release history is available in [GitHub Releases](https://github.com/microsoft/mssql-django/releases) and the repository [CHANGELOG](https://github.com/microsoft/mssql-django/blob/dev/CHANGELOG.md).
+
+## mssql-django 2.0 Release Notes (September 2026)
+
+### Added:
+* Added per-database opt-in support for Microsoft's mssql-python driver while retaining pyodbc as the default (#596, #597, #599)
+
+### Changed:
+* Set the supported baseline to Django 5.2, 6.0, and 6.1 on CPython 3.10 through 3.14, with Python 3.12 or newer required for Django 6.0 and 6.1 (#598, #605)
+* Made mssql-python 1.15.0 or newer a required dependency while retaining pyodbc as the default (#599)
+* Replaced pytz with standard-library `zoneinfo` and `tzdata` (#535)
+* Allowed future SQL Server releases to use the latest capabilities known to the backend instead of failing version validation (#609)
+
+### Fixed:
+* Defaulted an omitted or empty `HOST` to `localhost` for mssql-python connections (#613)
+* Honored explicit `MARS_Connection` settings for Microsoft Fabric Warehouse connections (#600)
+* Escaped SQL Server bracket wildcards in pattern lookups using `F()` expressions (#575)
+* Escaped single quotes in `inspectdb --schema` metadata queries (#583)
+
+### Breaking changes:
+* Python 3.8 and 3.9, Django 3.2 through 5.1, and SQL Server 2016 are no longer supported
+* mssql-python 1.15.0 or newer is now a required dependency, including when pyodbc is selected
+* Installation is limited to platforms with compatible mssql-python distributions; other environments must remain on mssql-django 1.8.0
+
+[Read the complete mssql-django 2.0 release notes](https://github.com/microsoft/mssql-django/releases/tag/2.0.0).
+
+## mssql-django 1.8.0 Release Notes (August 2026)
+
+### Added:
+* Added Django 6.1 support (#553, #554, #555, #556, #563, #564)
+* Added Django 6.1 foreign-key introspection, including the database `ON DELETE` rule (#556)
+
+### Changed:
+* Declared unsupported Django 6.1 database-level referential actions and bitwise aggregates so they fail explicitly instead of producing incorrect behavior (#553, #554)
+* Updated query compilation for Django 6.1's identifier quoting API (#555, #563)
+
+## mssql-django 1.7.4 Release Notes (July 2026)
+
+### Fixed:
+* Preserved escaped `%%` literals in raw and annotated `GROUP BY` queries (#537)
+* Supported `IntegerChoices` parameters in raw `GROUP BY` queries (#541)
+
+## mssql-django 1.7.3 Release Notes (June 2026)
+
+### Fixed:
+* Fixed `KeyError` when connecting through a `DatabaseWrapper` subclass (#532)
+* Stopped adding `Trusted_Connection` or SSPI when an explicit `Authentication=` mode is configured (#533)
+
+## mssql-django 1.7.2 Release Notes (May 2026)
+
+### Fixed:
+* Fixed `.explain()` compatibility with Django 4.0 and newer (#524)
+* Preserved timezone offsets from `DATETIMEOFFSET` values and used `SYSDATETIMEOFFSET()` for `Now()` when `USE_TZ=True` (#484)
+
+## mssql-django 1.7.1 Release Notes (April 2026)
+
+### Added:
+* Added Microsoft Fabric SQL Database support for `EngineEdition=12` (#518)
+
+### Fixed:
+* Fixed `AlterField` migrations for descending fields in `Meta.indexes` (#519)
 
 ## mssql-django 1.7 Release Notes (March 2026)
 ### Added:
@@ -12,24 +74,24 @@ This page includes anticipated release notes for work-in-progress. Each release 
 ### Improved:
 * Enhanced `quote_name()` identifier handling for aliases with periods (#490)
 * Meta.indexes restoration on field alteration (#498)
-* Pipeline and CI infrastructure — public ADO pipelines, SQL Server 2025 CI (#473, #474)
+* Pipeline and CI infrastructure, including public ADO pipelines and SQL Server 2025 CI (#473, #474)
 
 ### Fixed:
-* JSON lookup path handling — prevent double-escaping of special characters (#506)
+* JSON lookup path handling to prevent double-escaping of special characters (#506)
 * Batching and ORDER BY compatibility with offset queries (#507)
 * `db_default` bulk insert alignment (#508)
 * JSON ordering deduplication and exclusion hygiene (#509)
 * StringAgg `order_by` support including OuterRef handling (#510, #511, #512)
-* Package distribution — exclude testapp from pip installs (#503)
+* Package distribution now excludes testapp from pip installs (#503)
 
 ## mssql-django 1.6 Release Notes (August 2025)
 ### Added:
 * Django 5.1 support (#452, #454, #456, #457)
-* Django 5.2 support — improved identifier quoting, auto-schema creation, JSONArray function (#468, #460, #461)
+* Django 5.2 support with improved identifier quoting, auto-schema creation, and JSONArray function (#468, #460, #461)
 
 ### Improved:
-* Enhanced JSON functionality — backward-compatible lookup logic, refactored `has_key` (#448, #459)
-* Pipeline infrastructure — retry mechanism, improved ODBC installation, excluded uncovered tests (#455, #446, #449, #451)
+* Enhanced JSON functionality with backward-compatible lookup logic and a refactored `has_key` (#448, #459)
+* Pipeline infrastructure with a retry mechanism, improved ODBC installation, and excluded uncovered tests (#455, #446, #449, #451)
 
 ### Fixed:
 * Comprehensive test exclusions for Django 5.2 SQL Server limitations (#469)
